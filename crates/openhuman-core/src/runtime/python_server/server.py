@@ -148,6 +148,8 @@ def _kompress_compress(params):
     _load_kompress()
     import torch
 
+import utils.transport
+import utils.session
     device = getattr(_kompress_model, "_oh_device", "cpu")
     with torch.no_grad():
         enc = _kompress_tok(
